@@ -1,0 +1,251 @@
+#index;name
+1;The Black
+2;The Green
+3;The Big
+4;The Dark
+5;The Last
+6;After
+7;Before
+8;Behind
+9;Kung Fu
+10;Karate
+11;Taekwondo
+12;Sim
+13;The First
+14;Return of
+15;The End of
+16;Ace of
+17;Battle of
+18;Greco-Roman Wrestling
+19;FILA Grappling
+20;Sumo
+21;Catch Wrestling
+22;Folk Wrestling
+23;Dambe
+24;Kendo
+25;Fencing
+26;Fist Fighting
+27;Full Contact Karate
+28;Fist
+29;Bare-Knuckle Boxing
+30;Greek Wrestling
+31;Combat Sambo
+32;Modern Arnis
+33;Modern Competitive Jousting
+34;Knife Fight
+35;Ninjutsu
+36;Self Defense
+37;Odbrana
+38;Red
+39;The Red
+40;The
+41;The New
+42;The old
+43;Tactical
+44;Quarterstaff
+45;Singlestick
+46;Eskrima
+47;Baton Francais
+48;Hard
+49;Mega
+50;Monty
+51;Rise of
+52;Land of
+53;City of
+54;Legacy of
+55;Legend of
+56;Legendary
+57;Muay Thai
+58;Big
+59;Lord of
+60;The Return of The
+61;Muay Lao
+62;Lost
+63;Hidden
+64;Face of The
+65;Fable
+66;Fabulous
+67;Fading
+68;Fantasy
+69;Fatal
+70;Final
+71;Flying
+72;Forge of The
+73;Tale of The
+74;The Biggest
+75;The Amazing
+76;The Impossible
+77;The
+78;The Silent
+79;The Quiet
+80;World of
+81;The
+82;Golden
+83;Silver
+84;The
+85;Final
+86;Budo
+87;Bujutsu
+88;Musul
+89;Thai Boxing
+90;Martial Arts
+91;Martial Arts
+92;Boxing
+93;Kickboxing
+94;Shoot Boxing
+95;Judo
+96;Wrestling
+97;Wrestling
+98;Freestyle Wrestling
+99;Jiu Jitsu
+100;The
+101;Eye
+102;Hammer
+103;Warrior
+104;Fighter
+105;Devil
+106;Dragon
+107;Outcast
+108;Lord
+109;Fighter
+110;Fighter
+111;Fighter
+112;Warrior
+113;Warrior
+114;Warrior
+115;Warrior
+116;Master
+117;Master
+118;Killer
+119;Killer
+120;Killer
+121;Attack
+122;Attack
+123;Attack
+124;Champ
+125;Fighter
+126;Champion
+127;Dragon
+128;Champion
+129;Champion
+130;Champion
+131;Secret
+132;Killer
+133;Moon
+134;Midnight
+135;Morning
+136;Metro
+137;City
+138;Land
+139;Reality
+140;Dreamland
+141;Operation
+142;Force
+143;Strike
+144;Wasteland
+145;Tower
+146;Nuke
+147;Runner
+148;Ninja
+149;Elite
+150;War
+151;Champion
+152;Champion
+153;Combat
+154;Combat
+155;Avenger
+156;Wings
+157;Revenge
+158;Afterlife
+159;Katana
+160;Fireball
+161;Astal
+162;Land
+163;War Monger
+164;Bandit
+165;Killing Machine
+166;Magic
+167;Storm
+168;Cities
+169;Gods
+170;Death
+171;Fights
+172;Thunder
+173;Firefly
+174;Tiger
+175;Lion
+176;House
+177;Serpent
+178;History
+179;Mission
+180;Kings
+181;Story
+182;Rumors
+183;Opposites
+184;Path
+185;Patriots
+186;Phantom
+187;Occupant
+188;Power
+189;Power
+190;Revenge
+191;Prince
+192;Love
+193;Secret
+194;Saboteur
+195;Hell
+196;Hell
+197;Brothers
+198;Shield
+199;Sword
+200;Explosion
+201;Warmonger
+202;Beater
+203;Slayer
+204;Bareknuckler
+205;Fist
+206;Knockdown
+207;Knock
+208;Hit
+209;Hitter
+210;Hitting
+211;Lay
+212;Pulsate
+213;Pulsating
+214;Batter
+215;Hammering
+216;Simmering
+217;Beat
+218;Strike
+219;Defeat
+220;Slap
+221;Bang
+222;Belt
+223;Impact
+224;Downfall
+225;Downhammer
+226;Beatlord
+227;Beatmaster
+228;Beatbeast
+229;Hitmaster
+230;Hithammer
+231;Slapfist
+232;Hammerfist
+233;Hammerbeast
+234;Beast
+235;Rumble
+236;Deadly Fist
+237;Undertaker
+238;Deathbringer
+239;Rumbler
+240;Punch
+241;Fist Punch
+242;Puncher
+243;Morator
+244;Fistador
+245;Hitator
+246;Fister
+247;Hospitalizer
+248;Power Fist
+249;Power Punch
+250;Power Hit

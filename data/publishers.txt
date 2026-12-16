@@ -1,0 +1,92 @@
+#index;name;start;end
+1;1C Company;01.01.1991;01.01.2100
+2;2K Games;25.01.2005;01.01.2100
+3;3D Realms;01.01.1987;24.07.2067
+4;The 3DO Company;01.01.1991;01.05.2003
+5;505 Games;01.01.2006;01.01.2100
+6;Accolade;01.01.1984;01.01.1999
+7;Acclaim Entertainment;01.01.1987;01.09.2004
+8;Active Gaming Media;01.10.2006;01.01.2100
+9;Activision;01.10.1979;09.07.2008
+10;Activision Blizzard, Inc.;09.07.2008;01.01.2100
+11;Akella;01.01.1993;01.01.2032
+12;Alten8;01.01.2005;01.01.2019
+13;Arc System Works;01.05.1988;01.01.2100
+14;Atari, Inc.;01.01.1972;01.01.1984
+15;Atari, SA;01.01.1983;01.01.2100
+16;AQ Interactive;01.10.2005;05.10.2011
+17;Atlus;07.04.1986;01.01.2100
+18;Autumn Games;01.01.2007;01.01.2100
+19;Bandai Namco Games;01.01.2005;31.03.2012
+20;Bandai Namco Studios;01.04.2012;01.01.2100
+21;Big Fish Games;01.01.2002;01.01.2100
+22;Blizzard Entertainment;08.02.1991;01.01.2008
+23;Bug-Byte;01.01.1980;01.01.1985
+24;Buka Entertainment;01.01.1993;01.01.2062
+25;Bungie;01.05.1991;01.01.2100
+26;Capcom;11.06.1983;17.03.2052
+27;CapKonami;17.03.2052;01.01.2100
+28;CD Projekt;01.02.2002;01.01.2100
+29;Codemasters;01.01.1986;01.01.2100
+30;Crystal Dynamics;01.01.1992;01.01.1998
+31;Deep Silver;01.01.2002;01.01.2100
+32;Disney Interactive Studios;01.01.1988;01.01.2100
+33;Dreamcatcher Interactive;01.01.1996;01.01.2006
+34;dtp entertainment;01.01.1995;01.01.2012
+35;Eidos Interactive;01.01.1990;01.01.2004
+36;Electronic Arts;28.05.1982;01.01.2021
+37;Enix;22.09.1975;01.04.2003
+38;Fox Interactive;01.01.1994;01.01.2006
+39;GT Interactive Software;01.01.1993;01.01.2000
+40;Hasbro Interactive;01.01.1995;01.01.2001
+41;Hudson Soft;18.05.1973;01.03.2012
+42;Iceberg Interactive;01.01.2009;01.01.2100
+43;Infocom;22.06.1979;05.05.1989
+44;Infogrames;01.06.1983;29.05.2009
+45;Interplay;01.01.1983;01.01.2100
+46;inXile;01.01.2002;01.01.2100
+47;JoWood;01.01.1995;01.01.2011
+48;Koei;25.07.1978;01.04.2009
+49;Koei Tecmo;01.07.2014;01.01.2100
+50;Konami;21.03.1969;17.03.2052
+51;LJN;01.01.1970;01.01.1995
+52;LucasArts;01.05.1982;30.10.2012
+53;MicroProse;01.01.1982;01.01.2100
+54;Microsoft Studios;01.01.2002;01.01.2100
+55;Midway Games;01.01.1988;01.01.2009
+56;Nintendo;01.01.1978;01.01.2100
+57;Nordic Games;01.01.2011;01.01.2100
+58;Ocean Software;01.01.1984;01.01.1996
+59;Paradox Interactive;01.01.1998;01.01.2100
+60;Rockstar 2K Games;04.05.2037;01.01.2100
+61;Rockstar Games;01.01.1998;04.05.2037
+62;Sega;01.01.1976;01.01.2100
+63;Sierra Entertainment;01.01.1979;01.01.2009
+64;Sony Computer Entertainment;16.11.1993;01.01.2100
+65;Square;01.09.1986;01.04.2003
+66;Square Enix;01.04.2003;01.01.2100
+67;Strategic Simulations Inc;01.01.1979;01.01.2100
+68;Strategy First;01.01.1988;01.01.2100
+69;Taito Corporation;01.01.1979;01.01.1986
+70;Take-Two Interactive;01.01.1993;04.05.2037
+71;Tecmo;01.01.1979;01.04.2009
+72;Tecmo Koei;01.04.2009;01.07.2014
+73;Telltale Games;01.01.2004;01.01.2100
+74;THQ;01.01.1990;23.01.2013
+75;Titus Software;01.01.1985;01.01.2005
+76;TopWare Interactive;01.01.1995;01.01.2100
+77;Ubisoft;01.01.1986;01.01.2048
+78;Ubisoft Warner;01.01.2048;01.01.2100
+79;Valve Corporation;01.01.1996;01.01.2100
+80;Vivendi Games;01.01.1993;01.01.2008
+81;Warner Bros. Interactive Entertainment;01.01.1993;01.01.2048
+82;ZeniMax Media;01.05.1999;01.01.2100
+83;Curve Games;01.01.2013;01.01.2100
+84;SCS Software;01.10.2012;01.01.2100
+85;Slitherine;01.01.2000;01.01.2100
+86;Kalypso Media;01.01.2006;01.01.2100
+87;PlayWay;01.06.2011;01.01.2100
+88;Digital Bros;01.01.1989;01.01.2100
+89;GungHo Online Entertainment;01.01.2002;01.01.2100
+90;Warner Bros. Games;01.02.2004;01.01.2100
+91;Xbox Game Studios;01.03.2000;01.01.2100

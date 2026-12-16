@@ -1,0 +1,49 @@
+1;Shibuya;Japan;4;1033@158
+2;Yogyakarta;Indonesia;1;940@342
+3;Seoul;South Korea;2;995@158
+4;New Delhi;India;1;820@195
+5;Shanghai;China;2;978@182
+6;Karachi;Pakistan;1;780@200
+7;New York;USA;5;265@140
+8;São Paulo;Brazil;1;360@410
+9;Mexico City;Mexico;1;160@230
+10;Cairo;Egypt;1;645@178
+11;Beijing;China;4;950@145
+12;Osaka;Japan;2;1020@161
+13;Moscow;Russia;4;660@70
+14;Buenos Aires;Argentina;1;325@460
+15;Rio de Janeiro;Brazil;2;370@408
+16;Karachi;Pakistan;1;780@200
+17;Chicago;USA;3;222@130
+18;York;England;3;535@90
+19;Johannesburg;South Africa;2;630@430
+20;Shanghai;China;1;960@210
+21;Bangkok;Thailand;1;910@255
+22;Toronto;Canada;3;265@115
+23;Santiago;Chile;1;272@455
+24;San Francisco;USA;4;95@140
+25;Miami;USA;4;228@198
+26;Washington DC;USA;3;255@148
+27;Madrid;Spain;3;520@140
+28;Dallas;USA;2;180@170
+29;Singapore;Singapore;1;928@305
+30;Saint Petersburg;Russia;3;630@52
+31;Vancouver;Canada;2;118@80
+32;Sydney;Australia;4;1085@455
+33;Los Angeles;USA;3;100@164
+34;Stockholm;Sweden;1;615@52
+35;Berlin;Germany;2;577@85
+36;Hamburg;Germany;2;570@80
+37;Munich;Germany;2;570@100
+38;Dublin;Ireland;1;510@80
+39;Athens;Greece;1;610@146
+40;Helsinki;Finland;1;615@52
+41;Amsterdam;Netherlands;1;550@85
+42;Rome;Italy;1;585@132
+43;Frascati;Italy;1;573@122
+44;Paris;France;3;540@105
+45;Barcelona;Spain;2;535@135
+46;Perth;Australia;1;955@450
+47;Melbourne;Australia;1;1050@480
+48;Denver;USA;1;170@160
+49;Marseille;France;3;550@120
