@@ -1,22 +1,22 @@
 # GGM PGF
 
-PGF 3.0 for **GamersGoMakers** expands the historical catalogs, adds supplemental platform art, and rebalances the studio economy and research progression.
+PGF 3.0 for **GamersGoMakers** includes the content from PGF Expansion 2.2, expanded historical catalogs, remastered artwork, and a rebalanced studio economy and research system.
 
 ## Install
 
 1. Make a working copy of your own Steam installation of **GamersGoMakers 1.1.7.1**.
-2. Install the original **PGF Expansion 2.2** into that copy, or use an existing **PGF 3.0** installation.
-3. Download `PGF-3.0.zip` from [GitHub Releases](https://github.com/PGF-Official/GGM-PGF/releases/latest) and copy its `data` and `platforms` folders into the working copy, accepting the replacements.
-4. Start the game with a new campaign to load the updated catalogs.
+2. Download `PGF-3.0-Full.zip` from [GitHub Releases](https://github.com/PGF-Official/GGM-PGF/releases/latest). It includes Expansion 2.2, so you can install it directly on a clean Steam copy.
+3. Extract the ZIP into your working copy next to `ggm.exe`. Merge the folders and accept the file replacements.
+4. Run `ggm.exe` and start a new campaign to load the updated catalogs and starting balance.
 
-Use the executable and other game files from your existing installation. This repository contains the catalog overlay and the supplemental artwork needed by its platform records. The broader local HD remaster is a separate asset set.
+The full ZIP supplies the mod data and external artwork. It uses your Steam executable, runtime libraries, and existing user settings. Download the named release asset to get the complete set of artwork.
 
 ## Contents
 
 - 161 platform records, including Vectrex, ColecoVision, Intellivision, Atari 800, MSX, MSX2, iOS, and Android.
 - 16,588 film records in each of the seven language folders. The two data passes added 14,446 titles cross-checked against theatrical schedules or release years and production credits.
 - 634 rival studios, 91 publishers, 323 topics, and 152 simulated licenses.
-- Original transparent artwork for the new platform entries and a replacement for the LaserActive image required by the legacy PGF install.
+- Transparent hardware artwork, remastered box covers and console designer layers, and updated furniture, avatars, and interface artwork.
 - A $30,000 opening budget, lower early development and platform fees, a broader spread of platform audience weights, revised advertising, and adjusted facility, talent, and license costs.
 - Rebalanced bonuses, costs, and time requirements for 98 research entries. Patch research costs $2,500, Simple A.I. costs $8,000, and the top Photo Realism weight is 0.82.
 
@@ -30,5 +30,5 @@ GamersGoMakers is by gnifrebel Games. PGF Expansion is the source mod. The [MGT2
 
 ## Compatibility checks
 
-The catalog and artwork overlay passed a 30-day simulation check with GamersGoMakers 1.1.7.1 and PGF 2.2. The release notes record the separate rebalance check for the downloadable ZIP.
+The release notes record the installation and in-game checks for the complete ZIP.
 
